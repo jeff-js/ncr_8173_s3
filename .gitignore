@@ -1,0 +1,33 @@
+# Entorno virtual
+venv/
+env/
+.env
+
+# Base de datos
+instance/
+*.db
+*.sqlite3
+
+# Cobertura de pruebas
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
+
+docs
+
