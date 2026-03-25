@@ -10,6 +10,7 @@ Proyecto académico desarrollado para la asignatura **NRC-8173 - Pruebas de Soft
 - [Nicolas Esteban Rojas Cuervo](nicolas.rojas-cu@uniminuto.edu.co)
 - [Karol Nicol Osorio Sanchez](karol.osorio-s@uniminuto.edu.co)
 - [Jefferson Aguilar Suarez](jefferson.aguilar-m@uniminuto.edu.co)
+
 ---
 
 ## Tabla de Contenidos
